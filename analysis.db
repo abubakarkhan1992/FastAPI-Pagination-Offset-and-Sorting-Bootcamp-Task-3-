@@ -1,0 +1,143 @@
+{
+  "usr-001": [
+    {
+      "analysis_id": "anl-001",
+      "user_id": "usr-001",
+      "text": "Dummy text written for An@lysis pUrpOse",
+      "analysed_at": "2026-04-08T13:52:04.392731",
+      "word_count": 6,
+      "uppercase_usage": {
+        "count": 4,
+        "characters": [
+          "D",
+          "A",
+          "U",
+          "O"
+        ]
+      },
+      "special_characters": {
+        "count": 1,
+        "characters": [
+          "@"
+        ]
+      }
+    },
+    {
+      "analysis_id": "anl-002",
+      "user_id": "usr-001",
+      "text": "Another DuMMy text written for An@lysis pUrpOse wItH m!oRe Sp#ec!@l Ch^ara&ct*ers",
+      "analysed_at": "2026-04-08T14:17:07.437516",
+      "word_count": 11,
+      "uppercase_usage": {
+        "count": 12,
+        "characters": [
+          "A",
+          "D",
+          "M",
+          "M",
+          "A",
+          "U",
+          "O",
+          "I",
+          "H",
+          "R",
+          "S",
+          "C"
+        ]
+      },
+      "special_characters": {
+        "count": 8,
+        "characters": [
+          "*",
+          "#",
+          "&",
+          "@",
+          "^",
+          "!"
+        ]
+      }
+    }
+  ],
+  "usr-003": [
+    {
+      "analysis_id": "anl-001",
+      "user_id": "usr-003",
+      "text": "I @m noW TesT!nG oFFseT w!tH l!m!T oF tEn WORDS",
+      "analysed_at": "2026-04-09T15:01:28.206881",
+      "word_count": 10,
+      "uppercase_usage": {
+        "count": 17,
+        "characters": [
+          "G",
+          "D",
+          "R",
+          "F",
+          "E",
+          "I",
+          "H",
+          "O",
+          "W",
+          "S",
+          "T"
+        ]
+      },
+      "special_characters": {
+        "count": 5,
+        "characters": [
+          "@",
+          "!"
+        ]
+      }
+    }
+  ],
+  "usr-004": [],
+  "usr-005": [],
+  "usr-006": [],
+  "usr-007": [],
+  "usr-008": [
+    {
+      "analysis_id": "anl-001",
+      "user_id": "usr-008",
+      "text": "Should we START@@@@@@  some WOrk  re21341@ to @lll WE @are ^$#*^%^$%$%#",
+      "analysed_at": "2026-04-10T13:15:06.083827",
+      "word_count": 11,
+      "uppercase_usage": {
+        "count": 10,
+        "characters": [
+          "R",
+          "E",
+          "O",
+          "A",
+          "W",
+          "S",
+          "T"
+        ]
+      },
+      "special_characters": {
+        "count": 21,
+        "characters": [
+          "*",
+          "@",
+          "$",
+          "^",
+          "%",
+          "#"
+        ]
+      }
+    }
+  ],
+  "usr-009": [],
+  "usr-010": [],
+  "usr-011": [],
+  "usr-012": [],
+  "usr-013": [],
+  "usr-014": [],
+  "usr-015": [],
+  "usr-016": [],
+  "usr-017": [],
+  "usr-018": [],
+  "usr-019": [],
+  "usr-020": [],
+  "usr-021": [],
+  "usr-022": []
+}
